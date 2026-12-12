@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetPlans - Broadband Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Page heading -->
+    <header>
+        <h1>NetPlans</h1>
+        <p>Compare our broadband plans</p>
+    </header>
+
+    <main>
+
+        <!-- Search box and sort dropdown -->
+        <section class="controls">
+            <input type="text" id="searchBox" placeholder="Search by plan name...">
+
+            <select id="sortSelect">
+                <option value="none">Sort by...</option>
+                <option value="speed">Speed (high to low)</option>
+                <option value="price">Price (low to high)</option>
+            </select>
+        </section>
+
+        <!-- Message for errors / no records -->
+        <p id="message"></p>
+
+        <!-- Plans table (rows are added by JavaScript) -->
+        <section class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Plan Name</th>
+                        <th>Speed (Mbps)</th>
+                        <th>Price / Month</th>
+                        <th>Data Limit</th>
+                        <th>OTT Apps</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+        </section>
+        <p class="hint">Click a row for details. Double-click a row to compare it with the cheapest plan. The green row is the cheapest plan.</p>
+
+        <!-- Details box (click) and comparison box (double-click) -->
+        <section class="boxes">
+            <div class="box" id="detailsBox">
+                <h3>Plan Details</h3>
+                <p>Click on a plan to see its details.</p>
+            </div>
+
+            <div class="box" id="compareBox">
+                <h3>Comparison</h3>
+                <p>Double-click on a plan to compare it with the cheapest plan.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NetPlans. Case Study 92 - Web Fundamentals.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

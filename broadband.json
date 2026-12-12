@@ -1,0 +1,14 @@
+[
+    { "name": "Basic Start",     "speed": 30,   "price": 399,  "data": "100 GB",    "ott": [] },
+    { "name": "Student Plan",    "speed": 50,   "price": 449,  "data": "200 GB",    "ott": ["Hotstar"] },
+    { "name": "Home Lite",       "speed": 40,   "price": 499,  "data": "150 GB",    "ott": ["Hotstar"] },
+    { "name": "Home Plus",       "speed": 60,   "price": 599,  "data": "300 GB",    "ott": ["Hotstar", "SonyLIV"] },
+    { "name": "Smart Saver",     "speed": 75,   "price": 649,  "data": "500 GB",    "ott": ["Hotstar"] },
+    { "name": "Family Pack",     "speed": 100,  "price": 799,  "data": "1000 GB",   "ott": ["Hotstar", "Prime Video", "SonyLIV"] },
+    { "name": "Work From Home",  "speed": 100,  "price": 899,  "data": "1200 GB",   "ott": ["Prime Video"] },
+    { "name": "Streamer",        "speed": 150,  "price": 999,  "data": "1500 GB",   "ott": ["Netflix", "Prime Video", "Hotstar"] },
+    { "name": "Gamer Pro",       "speed": 200,  "price": 1199, "data": "Unlimited", "ott": ["Prime Video", "ZEE5"] },
+    { "name": "Super Fast",      "speed": 300,  "price": 1499, "data": "Unlimited", "ott": ["Netflix", "Prime Video", "Hotstar", "SonyLIV"] },
+    { "name": "Business Boost",  "speed": 500,  "price": 2499, "data": "Unlimited", "ott": ["Netflix", "Prime Video"] },
+    { "name": "Ultra Gigabit",   "speed": 1000, "price": 3999, "data": "Unlimited", "ott": ["Netflix", "Prime Video", "Hotstar", "SonyLIV", "ZEE5"] }
+]
